@@ -19,6 +19,8 @@
     <ProjectReference Include="..\Activity3\Activity3.csproj" />
     <ProjectReference Include="..\Activity4\Activity4.csproj" />
     <ProjectReference Include="..\Activity5\Activity5.csproj" />
+    <ProjectReference Include="..\Activity6.Console\Activity6.Console.csproj" />
+    <ProjectReference Include="..\Activity6\Activity6.csproj" />
   </ItemGroup>
 
   <ItemGroup>

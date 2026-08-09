@@ -1,5 +1,6 @@
 <Solution>
   <Project Path="Activity1/Activity1.csproj" />
   <Project Path="Activity2/Activity2.csproj" />
+  <Project Path="Activity3/Activity3.csproj" Id="513a9219-9d1e-4db2-823f-0f67158eb1ec" />
   <Project Path="CoreNetActivities.Tests/CoreNetActivities.Tests.csproj" />
 </Solution>

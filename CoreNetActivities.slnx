@@ -7,5 +7,7 @@
   <Project Path="Activity6.Console/Activity6.Console.csproj" Id="4d3211ae-d007-4534-a715-dc06b89e0248" />
   <Project Path="Activity6/Activity6.csproj" Id="da327902-5f24-4167-9221-7a67546e3ee4" />
   <Project Path="Activity7/Activity7.csproj" Id="2757b76c-8138-4cce-9ae1-c5e029f71a4d" />
+  <Project Path="Activity8.Console/Activity8.Console.csproj" Id="454b9c15-748d-498f-8f6d-938559ef70cf" />
+  <Project Path="Activity8/Activity8.csproj" Id="82855a78-4043-4b40-b4ad-5b9eac6ae607" />
   <Project Path="CoreNetActivities.Tests/CoreNetActivities.Tests.csproj" />
 </Solution>

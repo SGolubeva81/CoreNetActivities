@@ -3,5 +3,6 @@
   <Project Path="Activity2/Activity2.csproj" />
   <Project Path="Activity3/Activity3.csproj" Id="513a9219-9d1e-4db2-823f-0f67158eb1ec" />
   <Project Path="Activity4/Activity4.csproj" Id="a37148da-181d-48d2-b781-e8f0b6f05924" />
+  <Project Path="Activity5/Activity5.csproj" Id="3ee4300e-7efc-4090-b2cf-547bc70b735e" />
   <Project Path="CoreNetActivities.Tests/CoreNetActivities.Tests.csproj" />
 </Solution>

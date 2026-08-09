@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Activity1/Activity1.csproj" />
+  <Project Path="CoreNetActivities.Tests/CoreNetActivities.Tests.csproj" />
+</Solution>

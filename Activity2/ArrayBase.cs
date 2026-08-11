@@ -60,11 +60,7 @@ namespace CSharp.Activity.Datastore
             // then use DEFAULT_SIZE instead.
             #endregion
 
-            if (arraySize <= 0)
-            {
-                arraySize = DEFAULT_SIZE;
-            }
-            storeArray = new T[arraySize];
+            storeArray = new T[arraySize <= 0 ? DEFAULT_SIZE : arraySize];
 
         }
 
@@ -145,7 +141,7 @@ namespace CSharp.Activity.Datastore
             //start solution
             #endregion
 
-            for(int i = 0; i < this.Count; i++)
+            for (int i = 0; i < this.Count; i++)
             {
                 if (storeArray[i].Equals(argToFind))
                 {
@@ -177,6 +173,7 @@ namespace CSharp.Activity.Datastore
                 this.Count++;
                 return this.Count - 1;
             }
+
             return NOT_IN_STRUCTURE;
         }
 
@@ -198,15 +195,13 @@ namespace CSharp.Activity.Datastore
                 throw new InvalidOperationException("Impossible to remove.");
             }
 
-            else
+            for (int i = index; i < this.Count - 1; i++)
             {
-                for (int i = index; i < this.Count - 1; i++)
-                {
-                    storeArray[i] = storeArray[i + 1];
-                }
-                storeArray[this.Count - 1] = default(T);
-                this.Count--;
+                storeArray[i] = storeArray[i + 1];
             }
+            storeArray[this.Count - 1] = default(T);
+            this.Count--;
+
             #endregion
         }
     }

@@ -54,7 +54,7 @@ namespace CSharp.Activity.Datastore
 
             //start solution
 
-            if (!typeof(T).IsValueType && next == null)
+            if (!typeof(T).IsValueType && next is null)
             {
                 throw new ArgumentNullException("next", "Input value cannot be null");
             }
@@ -85,7 +85,7 @@ namespace CSharp.Activity.Datastore
 
             //start solution
 
-            if(Count == 0)
+            if (Count == 0)
             {
                 throw new InvalidOperationException("Queue is empty");
             }
@@ -129,7 +129,7 @@ namespace CSharp.Activity.Datastore
             //start solution
             #endregion
 
-            if (!typeof(T).IsValueType && arg == null)
+            if (!typeof(T).IsValueType && arg is null)
             {
                 throw new ArgumentNullException("arg", "Input value cannot be null");
             }

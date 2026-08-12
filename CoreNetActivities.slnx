@@ -10,4 +10,6 @@
   <Project Path="Activity8.Console/Activity8.Console.csproj" Id="454b9c15-748d-498f-8f6d-938559ef70cf" />
   <Project Path="Activity8/Activity8.csproj" Id="82855a78-4043-4b40-b4ad-5b9eac6ae607" />
   <Project Path="CoreNetActivities.Tests/CoreNetActivities.Tests.csproj" />
+  <Project Path="LoanProcessing/LoanProcessing.csproj" Id="204b79e4-6bbb-4a26-af48-bdf28ed66bba" />
+  <Project Path="TrainEvents/TrainEvents.csproj" Id="46fd41f3-790b-4e33-8723-7d2a9f4cf69c" />
 </Solution>
